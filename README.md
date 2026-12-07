@@ -133,6 +133,21 @@ The complete analysis, Python code, visualizations, and conclusions are availabl
 
 The notebook is documented in Spanish.
 
+## Dataset Source and Attribution
+
+- **Dataset:** MetroPT: A Benchmark dataset for predictive maintenance
+- **Authors:** Bruno Veloso, João Gama, Rita Ribeiro and Pedro Pereira.
+- **Publication year:** 2022.
+- **Version:** V1.
+- **Platform:** Zenodo.
+- **Original file:** dataset_train.csv (1.6 GB).
+- **License:** Creative Commons Attribution 4.0 International (CC BY 4.0).
+- **DOI:** 10.5281/zenodo.6854240.
+
+[Original Dataset and Download](https://zenodo.org/records/6854240)
+
+[Associated Scientific Publication](https://doi.org/10.1038/s41597-022-01877-3)
+
 ## Reproducibility
 
 The analysis was developed and executed in Google Colab.
