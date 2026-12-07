@@ -101,6 +101,8 @@ Approximately 5.09% of complete operational periods exhibited statistically atyp
 - The longest event lasted more than six hours.
 - 1,400 additional periods exhibited statistically low minimum TP3 pressure despite having typical durations.
 
+![Operational periods by detection criterion](./images/anomaly_detection.png)
+
 ### COMP = 1
 
 - 4.83% of complete operational periods exhibited atypical durations.
