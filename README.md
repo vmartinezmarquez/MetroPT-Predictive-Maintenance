@@ -88,6 +88,12 @@ Additional analysis included:
 
 ## Key Findings
 
+### Atypical Duration Overview
+
+Approximately 5.09% of complete operational periods exhibited statistically atypical durations.
+
+![Atypical duration by operational state](./images/atypical_duration.png)
+
 ### COMP = 0
 
 - 5.34% of complete operational periods exhibited atypical durations.
